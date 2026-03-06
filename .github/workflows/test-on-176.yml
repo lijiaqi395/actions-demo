@@ -1,0 +1,14 @@
+name: Test on 192.168.120.176
+on: [push]
+
+jobs:
+  test:
+    runs-on: self-hosted  # 指定在你的服务器上运行
+    steps:
+      - name: Check server info
+        run: |
+          echo "Running on server IP: 192.168.120.176"
+          echo "OS version:"
+          cat /etc/os-release
+          echo "Current user:"
+          whoami
